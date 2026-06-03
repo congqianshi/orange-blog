@@ -1,0 +1,447 @@
+/* ==========================================
+   橙子的博客 —— 自定义样式
+   主题色：暖橙 #F4A460
+   ========================================== */
+
+/* -------- CSS 变量 -------- */
+:root {
+  --orange: #F4A460;
+  --orange-light: #f8d5a3;
+  --orange-dark: #d4823a;
+  --orange-bg: #fef9f2;
+  --text-primary: #333;
+  --text-secondary: #777;
+  --text-muted: #aaa;
+  --border: #eee;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 6px 24px rgba(244, 164, 96, 0.15);
+  --radius: 12px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* -------- 全局 -------- */
+body {
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--orange);
+  color: #fff;
+}
+
+::-moz-selection {
+  background: var(--orange);
+  color: #fff;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--orange-light);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orange);
+}
+
+/* -------- 链接 -------- */
+a {
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--orange-dark) !important;
+}
+
+/* -------- 卡片动效 -------- */
+.card-widget,
+.recent-post-info,
+.cardHover,
+#article-container .relatedPosts > div > div {
+  transition: transform var(--transition), box-shadow var(--transition);
+  border-radius: var(--radius) !important;
+}
+
+.card-widget:hover,
+.recent-post-info:hover,
+.cardHover:hover,
+#article-container .relatedPosts > div > div:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover) !important;
+}
+
+/* -------- 文章卡片 -------- */
+.recent-post-item {
+  border-radius: var(--radius) !important;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.recent-post-item:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* -------- 引用块 -------- */
+blockquote {
+  border-left-color: var(--orange) !important;
+  background: var(--orange-bg) !important;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.5rem !important;
+}
+
+/* -------- 代码块 -------- */
+figure.highlight {
+  border-radius: var(--radius) !important;
+  overflow: hidden;
+}
+
+/* -------- 按钮 -------- */
+#toTopButton,
+#rightside > div > button,
+#rightside_config {
+  transition: all var(--transition) !important;
+}
+
+#toTopButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(244, 164, 96, 0.3);
+}
+
+/* -------- 首页 banner -------- */
+#page-header #site-info {
+  animation: fadeInUp 0.8s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -------- 文章标题 -------- */
+#article-container h1,
+#article-container h2,
+#article-container h3 {
+  position: relative;
+  transition: color var(--transition);
+}
+
+#article-container h2:hover::before {
+  content: '🍊';
+  position: absolute;
+  left: -1.4em;
+  top: 0;
+  font-size: 0.8em;
+  animation: bounce 0.5s ease;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+/* -------- 关于页面 -------- */
+.about-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 2;
+}
+
+.about-avatar {
+  text-align: center;
+  margin: 2rem 0 3rem;
+}
+
+.about-avatar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--orange);
+  box-shadow: 0 0 0 6px var(--orange-light);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.about-avatar img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 0 8px var(--orange-light), 0 8px 24px rgba(244, 164, 96, 0.25);
+}
+
+.about-avatar h2 {
+  margin-top: 1.2rem;
+  color: var(--orange);
+  font-size: 1.6rem;
+}
+
+/* -------- 工具页面 -------- */
+.tools-intro,
+.flink-intro,
+.message-intro,
+.gallery-intro {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px dashed var(--border);
+}
+
+.tools-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+
+.tool-card {
+  display: flex;
+  gap: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  background: #fff;
+}
+
+.tool-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--orange-light);
+}
+
+.tool-icon {
+  font-size: 2.2rem;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--orange-bg);
+  border-radius: 12px;
+}
+
+.tool-info {
+  flex: 1;
+}
+
+.tool-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.tool-info p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin: 0.3rem 0 0.75rem;
+}
+
+.tool-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 0.5rem;
+}
+
+.tool-tag {
+  display: inline-block;
+  background: #f5f5f5;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  transition: background var(--transition), color var(--transition);
+}
+
+.tool-tag:hover {
+  background: var(--orange-light);
+  color: var(--orange-dark);
+}
+
+.tool-tag.primary {
+  background: var(--orange);
+  color: #fff;
+}
+
+.tool-tag.primary:hover {
+  background: var(--orange-dark);
+  color: #fff;
+}
+
+.tool-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: var(--orange) !important;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: transform var(--transition);
+}
+
+.tool-link:hover {
+  transform: translateX(4px);
+}
+
+/* -------- 相册页面 -------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.gallery-placeholder {
+  aspect-ratio: 1;
+  background: var(--orange-bg);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--orange-light);
+  transition: all var(--transition);
+}
+
+.gallery-placeholder:hover {
+  border-color: var(--orange);
+  background: #fff8f0;
+}
+
+.gallery-placeholder span {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.gallery-placeholder p {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* -------- 友链页面 -------- */
+.flink-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+/* -------- 留言板 -------- */
+.message-intro {
+  padding: 2rem 0 1rem;
+}
+
+/* -------- 文章 meta 标签 -------- */
+.article-meta__separate {
+  color: var(--orange-light) !important;
+}
+
+/* -------- 标签云 -------- */
+.tag-cloud-tags a {
+  transition: all var(--transition) !important;
+}
+
+.tag-cloud-tags a:hover {
+  background: var(--orange) !important;
+  color: #fff !important;
+  transform: scale(1.08);
+}
+
+/* -------- 分类标签 -------- */
+.category-list-count,
+.tag-list-count {
+  background: var(--orange-light) !important;
+  color: var(--orange-dark) !important;
+}
+
+/* -------- 分页器 -------- */
+#pagination .page-number.current {
+  background: var(--orange) !important;
+}
+
+/* -------- 加载动画 -------- */
+.pace .pace-progress {
+  background: var(--orange) !important;
+}
+
+/* -------- 通知条 -------- */
+.snackbar-container {
+  background: var(--orange) !important;
+}
+
+/* -------- 文章内图片 -------- */
+#article-container img {
+  border-radius: 8px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+#article-container img:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-hover);
+}
+
+/* -------- 目录滚动条 -------- */
+#card-toc .toc-link::before {
+  background-color: var(--orange) !important;
+}
+
+/* -------- 响应式 -------- */
+@media (max-width: 768px) {
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-avatar img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .about-wrapper {
+    line-height: 1.8;
+  }
+}
+
+/* -------- 过渡动画 -------- */
+#content-inner,
+#aside-content .card-widget {
+  animation: fadeIn 0.5s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#aside-content .card-widget:nth-child(1) { animation-delay: 0.05s; }
+#aside-content .card-widget:nth-child(2) { animation-delay: 0.1s; }
+#aside-content .card-widget:nth-child(3) { animation-delay: 0.15s; }
+#aside-content .card-widget:nth-child(4) { animation-delay: 0.2s; }
+#aside-content .card-widget:nth-child(5) { animation-delay: 0.25s; }
+#aside-content .card-widget:nth-child(6) { animation-delay: 0.3s; }

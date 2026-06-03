@@ -1,0 +1,540 @@
+# ======================================
+# Butterfly 主题配置 —— 橙子的博客
+# ======================================
+
+# --------------------------------------
+# 导航设置
+# --------------------------------------
+nav:
+  logo: /images/avatar.jpg
+  display_title: true
+  display_post_title: true
+  fixed: true
+
+menu:
+  Home: / || fas fa-home
+  about: /about/ || fas fa-user
+  gallery: /gallery/ || fas fa-images
+  link: /link/ || fas fa-link
+  message: /message/ || fas fa-comments
+  tools: /tools/ || fas fa-tools
+
+# --------------------------------------
+# 代码块
+# --------------------------------------
+code_blocks:
+  theme: darker
+  macStyle: true
+  height_limit: false
+  word_wrap: true
+  copy: true
+  language: true
+  shrink: false
+  fullpage: false
+
+# --------------------------------------
+# 社交链接
+# --------------------------------------
+social:
+  fab fa-github: https://github.com/liuchenlili || Github || '#24292e'
+
+# --------------------------------------
+# 图片设置
+# --------------------------------------
+favicon: /images/avatar.jpg
+
+avatar:
+  img: /images/avatar.jpg
+  effect: true
+
+disable_top_img: false
+
+default_top_img: /images/preview.png
+
+index_img: /images/preview.png
+
+archive_img: /images/preview.png
+
+tag_img: /images/preview.png
+
+category_img: /images/preview.png
+
+footer_img: false
+
+background: '#fdf6ee'
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /images/preview.png
+
+error_img:
+  flink: /images/avatar.jpg
+  post_page: /images/avatar.jpg
+
+error_404:
+  enable: true
+  subtitle: '页面走丢了...'
+  background: /images/preview.png
+
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+# --------------------------------------
+# 首页设置
+# --------------------------------------
+index_site_info_top: '35%'
+index_top_img_height: '420px'
+
+subtitle:
+  enable: true
+  effect: true
+  typed_option:
+    typeSpeed: 80
+    backSpeed: 40
+    backDelay: 2000
+    loop: true
+  source: false
+  sub:
+    - 写点东西，做点工具，留点痕迹。
+    - 你好，我是橙子 🍊
+
+index_layout: 3
+
+index_post_content:
+  method: 3
+  length: 400
+
+# --------------------------------------
+# 文章设置
+# --------------------------------------
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+  style_simple: false
+  scroll_percent: true
+
+post_copyright:
+  enable: true
+  decode: false
+  author_href:
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+reward:
+  enable: false
+  text:
+  QR_code:
+
+post_edit:
+  enable: false
+  url:
+
+related_post:
+  enable: true
+  limit: 6
+  date_type: created
+
+post_pagination: 1
+
+noticeOutdate:
+  enable: true
+  style: flat
+  limit_day: 365
+  position: top
+  message_prev: 距离上次更新已经过去
+  message_next: 天了，文章内容可能已经过时。
+
+# --------------------------------------
+# 页脚设置
+# --------------------------------------
+footer:
+  nav:
+  owner:
+    enable: true
+    since: 2025
+  copyright:
+    enable: true
+    version: true
+  custom_text: 橙子 🍊 写点东西，做点工具，留点痕迹。
+
+# --------------------------------------
+# 侧边栏设置
+# --------------------------------------
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: 写小说 / 做工具 / 看动漫
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Github
+      link: https://github.com/liuchenlili
+  card_announcement:
+    enable: true
+    content: 欢迎来到橙子的博客 🍊<br>想到什么写什么，随意逛逛~
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+    sort_order:
+  card_newest_comments:
+    enable: false
+    sort_order:
+    limit: 6
+    storage: 10
+    avatar: true
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+    sort_order:
+  card_tags:
+    enable: true
+    limit: 40
+    color: false
+    custom_colors:
+    orderby: random
+    order: 1
+    sort_order:
+  card_archives:
+    enable: true
+    type: monthly
+    format: YYYY年MM月
+    order: -1
+    limit: 8
+    sort_order:
+  card_post_series:
+    enable: true
+    series_title: false
+    orderBy: 'date'
+    order: -1
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    sort_order:
+    runtime_date: 2025/10/01
+
+# --------------------------------------
+# 右下角按钮
+# --------------------------------------
+rightside_bottom:
+
+translate:
+  enable: true
+  default: 繁
+  defaultEncoding: 2
+  translateDelay: 0
+  msgToTraditionalChinese: '繁'
+  msgToSimplifiedChinese: '簡'
+
+readmode: true
+
+# --------------------------------------
+# 暗黑模式
+# --------------------------------------
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: 1
+  start: 6
+  end: 18
+
+rightside_scroll_percent: true
+
+rightside_item_order:
+  enable: false
+  hide:
+  show:
+
+rightside_config_animation: true
+
+# --------------------------------------
+# 全局设置
+# --------------------------------------
+anchor:
+  auto_update: false
+  click_to_scroll: false
+
+photofigcaption: false
+
+copy:
+  enable: true
+  copyright:
+    enable: true
+    limit_count: 100
+
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
+
+busuanzi:
+  site_uv: true
+  site_pv: true
+  page_pv: true
+
+# --------------------------------------
+# 搜索设置
+# --------------------------------------
+search:
+  use: local_search
+  placeholder: 搜点什么...
+
+  local_search:
+    preload: false
+    top_n_per_article: 1
+    unescape: false
+    pagination:
+      enable: false
+      hitsPerPage: 8
+    CDN:
+
+# --------------------------------------
+# 分享
+# --------------------------------------
+share:
+  use: sharejs
+  sharejs:
+    sites: wechat,weibo,qq,copy_link
+
+# --------------------------------------
+# 评论（暂不启用，后续接 Waline）
+# --------------------------------------
+comments:
+  use:
+  text: true
+  lazyload: false
+  count: false
+  card_post_count: false
+
+# --------------------------------------
+# 美化 / 效果
+# --------------------------------------
+theme_color:
+  enable: true
+  main: '#F4A460'
+  paginator: '#E8963E'
+  button_hover: '#E8963E'
+  text_selection: '#F4A460'
+  link_color: '#F4A460'
+  meta_color: '#999'
+  hr_color: '#F4A460'
+  code_foreground: '#F47466'
+  code_background: 'rgba(27, 31, 35, .05)'
+  toc_color: '#F4A460'
+  blockquote_padding_color: '#F4A460'
+  blockquote_background_color: '#F4A460'
+  scrollbar_color: '#F4A460'
+  meta_theme_color_light: 'ffffff'
+  meta_theme_color_dark: '#0d0d0d'
+
+category_ui:
+tag_ui:
+
+rounded_corners_ui: true
+
+text_align_justify: false
+
+mask:
+  header: true
+  footer: true
+
+preloader:
+  enable: true
+  source: 1
+  pace_css_url:
+
+enter_transitions: true
+
+display_mode: light
+
+beautify:
+  enable: false
+  field: post
+  title_prefix_icon:
+  title_prefix_icon_color:
+
+font:
+  global_font_size:
+  code_font_size:
+  font_family:
+  code_font_family:
+
+blog_title_font:
+  font_link:
+  font_family:
+
+hr_icon:
+  enable: true
+  icon: '\f805'
+  icon_top:
+
+# --------------------------------------
+# 背景特效
+# --------------------------------------
+canvas_ribbon:
+  enable: false
+  size: 150
+  alpha: 0.6
+  zIndex: -1
+  click_to_change: false
+  mobile: false
+
+canvas_fluttering_ribbon:
+  enable: false
+  mobile: false
+
+canvas_nest:
+  enable: false
+  color: '244,164,96'
+  opacity: 0.6
+  zIndex: -1
+  count: 99
+  mobile: false
+
+fireworks:
+  enable: false
+  zIndex: 9999
+  mobile: false
+
+click_heart:
+  enable: false
+  mobile: false
+
+clickShowText:
+  enable: false
+  text:
+    - 🍊
+    - 橙子
+    - hello
+  fontSize: 15px
+  random: false
+  mobile: false
+
+# --------------------------------------
+# 图片灯箱
+# --------------------------------------
+lightbox:
+
+# --------------------------------------
+# 标签插件
+# --------------------------------------
+series:
+  enable: false
+  orderBy: 'title'
+  order: 1
+  number: true
+
+abcjs:
+  enable: false
+  per_page: true
+
+mermaid:
+  enable: true
+  code_write: false
+  theme:
+    light: default
+    dark: dark
+  open_in_new_tab: true
+  zoom_pan: true
+
+chartjs:
+  enable: false
+  fontColor:
+    light: 'rgba(0, 0, 0, 0.8)'
+    dark: 'rgba(255, 255, 255, 0.8)'
+  borderColor:
+    light: 'rgba(0, 0, 0, 0.1)'
+    dark: 'rgba(255, 255, 255, 0.2)'
+  scale_ticks_backdropColor:
+    light: 'transparent'
+    dark: 'transparent'
+
+note:
+  style: flat
+  icons: true
+  border_radius: 3
+  light_bg_offset: 0
+
+# --------------------------------------
+# 其他
+# --------------------------------------
+pjax:
+  enable: false
+  exclude:
+
+aplayerInject:
+  enable: false
+  per_page: true
+
+snackbar:
+  enable: true
+  position: bottom-left
+  bg_light: '#F4A460'
+  bg_dark: '#1f1f1f'
+
+instantpage: false
+
+lazyload:
+  enable: true
+  native: true
+  field: site
+  placeholder:
+  blur: false
+
+pwa:
+  enable: false
+  manifest:
+  apple_touch_icon:
+  favicon_32_32:
+  favicon_16_16:
+  mask_icon:
+
+Open_Graph_meta:
+  enable: true
+  option:
+
+structured_data:
+  enable: false
+
+css_prefix: true
+
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/custom.css">
+  bottom:
+
+CDN:
+  internal_provider: local
+  third_party_provider: jsdelivr
+  version: true
+  custom_format:
+  option:
